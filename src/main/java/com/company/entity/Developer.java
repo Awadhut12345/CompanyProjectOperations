@@ -5,6 +5,8 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 
+import java.util.Date;
+
 @Entity
 public class Developer {
 
@@ -19,10 +21,15 @@ public class Developer {
     private double salary;
     private String email;
 
+     // Date
+    private int yearOfBirth;
+
+    private String developerId;
+
     public Developer() {
     }
 
-    public Developer(int id, String firstname, String lastname, String city, int age, String gender, double salary, String email) {
+    public Developer(int id, String firstname, String lastname, String city, int age, String gender, double salary, String email, int yearOfBirth, String developerId) {
         this.id = id;
         this.firstname = firstname;
         this.lastname = lastname;
@@ -31,6 +38,8 @@ public class Developer {
         this.gender = gender;
         this.salary = salary;
         this.email = email;
+        this.yearOfBirth = yearOfBirth;
+        this.developerId = developerId;
     }
 
     public int getId() {
@@ -95,5 +104,22 @@ public class Developer {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public int getYearOfBirth() {
+        return yearOfBirth;
+    }
+
+    public void setYearOfBirth(int yearOfBirth) {
+
+        this.yearOfBirth = yearOfBirth;
+    }
+
+    public String getDeveloperId() {
+        return developerId;
+    }
+
+    public void setDeveloperId(String developerId) {
+        this.developerId = developerId;
     }
 }

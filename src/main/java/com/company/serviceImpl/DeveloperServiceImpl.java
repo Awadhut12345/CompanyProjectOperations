@@ -1,6 +1,7 @@
 package com.company.serviceImpl;
 
 import com.company.entity.Developer;
+import com.company.helper.DeveloperIdGenerator;
 import com.company.repository.DeveloperRepo;
 import com.company.service.DeveloperService;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -16,6 +17,12 @@ public class DeveloperServiceImpl implements DeveloperService {
 
     @Override
     public String saveDeveloper(Developer developer) {
+
+       String developerId = DeveloperIdGenerator.generateDeveloperId(developer);
+        developer.setDeveloperId(developerId);
+
+
+
         Developer savedDeveloper = developerRepo.save(developer);
         return "savedDeveloper";
     }
@@ -55,6 +62,20 @@ public class DeveloperServiceImpl implements DeveloperService {
         return updateDeveloper;
     }
 
+    @Override
+    public List<Developer> filterByCity(String city) {
+        return null;
+    }
+
+    @Override
+    public List<Developer> fiterByGender(String gender) {
+        return null;
+    }
+
+    @Override
+    public List<Developer> filterByCityAndGender(String city, String gender) {
+        return null;
+    }
 
 
 }

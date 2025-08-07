@@ -7,6 +7,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.ArrayList;
 import java.util.List;
 
 @RestController@RequestMapping("/developer")
@@ -45,4 +47,18 @@ public class DeveloperController {
         Developer updateDeveloper = developerService.updateDeveloper(id, developer);
         return new ResponseEntity<>(updateDeveloper, HttpStatus.OK);
     }
+
+
+//    public ResponseEntity<Developer> fiterByCityAndGender(@RequestParam String city, @RequestParam String gender) {
+//        List<Developer> sortedList = new ArrayList<>();
+//        if(gender != null) {
+//            developerService.fiterByGender(gender);
+//        } else {
+//
+//        }
+//
+//
+//    }
+
+
 }

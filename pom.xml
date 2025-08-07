@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.company</groupId>
 	<artifactId>MyFirstCompany-Intellij</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.2</version>
 	<name>MyFirstCompany-Intellij</name>
 	<description>MyFirstCompany-Intellij project for Spring Boot</description>
 	<url/>

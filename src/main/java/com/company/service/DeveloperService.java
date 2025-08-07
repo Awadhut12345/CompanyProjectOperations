@@ -16,4 +16,10 @@ public interface DeveloperService {
 
     public Developer updateDeveloper(int id, Developer newData);
 
+    public List<Developer> filterByCity(String city);
+
+    public List<Developer> fiterByGender(String gender);
+
+    public List<Developer> filterByCityAndGender(String city, String gender);
+
 }
